@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width=device-width, initial scale=1.0">
+    <title>document</title>
+ </head>   
+ <body>
+      <form action="/submit" method="post" name="user form">
+      <label for="username">username:</label>
+      <input type="text" id="username" name="username" placeholder="enter your name" required maxlength="10"><br>
+      <label for="Password">Password:</label>
+      <input type="password" id="Password" name="Password" placeholder="enter your password" required maxlength="10" pattern="A-Z@$"><br>
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="Email" placeholder="enter your email address" required maxlength="10"><br>
+      <label for="age">Age:</label>
+      <input type="text" id="age" name="username" placeholder="enter your age" required maxlength="3"><br>
+      <label for="pdffile">choose a pdf file</label>
+      <input type="file" id="pdffile" name="pdffile" accept=".Document"multiple><br><br>
+      <video controls>
+         <source src="video.mp4" type="video/mp4">
+      </video>
+      <canva id="mycanva" width="100" height="100"></canva>
+      
+      <form action="feedback.php" method="get">
+         <h2>feedback form</h2>
+         <label for="name">name:</label>
+         <input type="text" id="name" name="name" required><br><br>
+         <label for="feedback">your feedback:</label> 
+         <textarea id="feedback" name="feedback" rows="8" column="10" required ></textarea><br><br>
+         <p>for more information kindly visit below  website</p>
+         <a href="https://www.geeksforgeeks.org/" target="_top">geeksforgeeks</a><br>
+         <a href="https://www.javatpoint.com/" target="_blank">javatpoint</a><br>
+         <a href="https://www.youtube.com/" target="_parent">youtube</a><br>
+      </form><br><br>
+
+      <form action="url" method="get" name="user form">
+         <label for="gender">gender:</label>
+         <input type="radio" id="male" name="gender" value="male">
+         <label for="male">male:</label>
+         <input type="radio" id="female" name="gender" value="female">
+         <label for="female">female:</label>
+
+
+      </form>
+      <lable for="rating">Rating</lable>
+      <select id="rating"  name="rating">
+         <option value="1">1-poor</option>
+         <option value="2">2-average</option>
+         <option value="3">3-good</option>
+         <input type="checkbox" name="option" value="value">
+         
+      </select>
+      <button type="submit">submit feedback</button>
+      
+      <p>choose your hobbies:</p>
+      <label><input type="checkbox" name="hobbies"value="reading" checked>Reading</label><br>
+      <label><input type="checkbox" name="hobbies"value="sports" >sports</label><br>
+      <label><input type="checkbox" name="hobbies"value="arts">arts</label><br>
+      <button type="submit">submit</button>
+      
+      <button type="reset">upload</button>
+      <button type="submit">upload</button><br>
+      <button type="button">upload</button><br>
+      
+      </table>
+   </form>
+   <form action="feedback.php" method="get">
+      <label for="pdffile">choose a pdf file:</label>
+      <input type="file" id="pdffile" name="pdffile" accept=".pdf" accept=".document" multiple><br><br>
+      <button type="submit">upload</button>
+      <button type="reset">upload</button><br><br><br>
+      <label for="dog">dog:</label>
+      <input type="radio" id="german sherpard" name="dog" value="german sherpard">
+      <label for="german sherpard">german sherpard:</label>
+      <input type="radio" id="beagle" name="dog" value="beagle">
+      <label for="beagle">beagle:</label>
+      <div>
+         <p>
+            hello hello
+            <h1>world</h1>
+         </p>
+         <span>once upon a time,there lived a king.<br>the prince called evil prince.</span>
+      </div>
+      <header>
+      <ol type="I" start="1">
+         <li>intro</li>
+         <li>content</li>
+         <li>conculsion</li>
+         
+         <ul type="circle">
+            <li>apple</li>
+            <li>banana</li>
+            <li>orange</li> 
+        </ul>
+        <p>example for nedsted list</p>
+        <ul>
+         <li>fruits<ul>
+           
+            <li>apple</li>
+            <li>kiwi</li>
+            <li>berrys</li>
+        </ul></li>
+        <li>vegetables</li>
+        <ul>
+         <li>carrot</li>
+         <li>beans</li>
+         <li>sweet potato</li>
+        </ul></ul>
+        <dl>
+         <dt>html</dt>
+         <dd>hyper text markup language</dd>
+         <dt>css</dt>
+         <dd>cascading style sheet</dd>
+        </dl>
+        <strong>shree nidhi</strong>
+        <em>shreeee</em><br><br><br>
+        <p>tables</p>
+
+        <table border="2">
+         <tr>
+            <th>Row1,col1</th>
+            <th>Row2,cols2</th>
+         </tr>
+         <tr>
+            <td rowsspan="2">merged cell</td>
+            <td>Row2,col2</td>
+         </tr>
+         <td>Row3,col2</td>
+        </table>
+       
+
+        
+      </ol>
+     
+      </header>
+   </form>
+</body>
+</html>
+<br><br>
+
+  
